@@ -8,7 +8,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.metrics import accuracy_score
 
 # 1. Charger les données Excel
-data = pd.read_excel("C:/Users/Dell/Desktop/Master1_AI_NLPCV/S1/Frameworks d'implémentation de projets IA/sentiments.xlsx")
+data = pd.read_excel("sentiments.xlsx")
 
 X = data["Texte"]
 y = data["Sentiment"]
