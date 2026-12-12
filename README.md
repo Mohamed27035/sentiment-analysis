@@ -66,3 +66,6 @@ L'application utilise une interface Gradio permettant à l'utilisateur de saisir
 ## 8. Auteur
 
 Projet réalisé dans le cadre d'un TP de Frameworks d'implémentation de projets IA.
+
+## 9.lieu pour tester
+https://sentiment-analysis-j6y3.onrender.com/
